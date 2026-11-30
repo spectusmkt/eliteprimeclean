@@ -298,3 +298,29 @@
 .nope ul.pins li { padding-left: 1.4rem; }
 .nope ul.pins li::before { content: ""; width: 8px; height: 8px; top: .55em; border: 0; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(201,165,100,.2); }
 .on-ink .lead, .lux .rental-band .lead { color: #c9c5bc; }
+
+/* ---------- Residential recurring offer ---------- */
+.promo-bar { display: block; background: var(--gold); color: var(--ink); text-align: center; font-size: .88rem; font-weight: 500; padding: .55rem 16px; text-decoration: none; position: relative; z-index: 60; }
+.promo-bar b { font-weight: 700; }
+.promo-bar u { text-underline-offset: 3px; }
+.offer { background: linear-gradient(120deg, #e3cc9b, #c9a564 55%, #b08d4f); color: var(--ink); padding: clamp(2.5rem, 6vw, 4rem) 0 1.4rem; position: relative; overflow: hidden; }
+.offer::before { content: "✦"; position: absolute; right: 4%; top: -.3em; font-size: 14rem; line-height: 1; color: rgba(255,255,255,.18); pointer-events: none; }
+.offer-grid { display: grid; grid-template-columns: auto 1fr auto; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; position: relative; }
+@media (max-width: 900px) { .offer-grid { grid-template-columns: 1fr; text-align: left; } }
+.offer-badge { width: 150px; height: 150px; border-radius: 50%; background: #121215; color: var(--gold); display: grid; place-content: center; text-align: center; box-shadow: 0 0 0 8px rgba(18,18,21,.12); transform: rotate(-8deg); }
+.offer-badge strong { font-size: 3.2rem; line-height: 1; font-weight: 700; letter-spacing: -.04em; }
+.offer-badge span { font-size: 1rem; font-weight: 600; letter-spacing: .3em; color: #fff; margin-top: .2rem; }
+@media (max-width: 900px) { .offer-badge { width: 110px; height: 110px; } .offer-badge strong { font-size: 2.4rem; } }
+.offer-kicker { font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.offer h2 { color: var(--ink); font-size: clamp(1.6rem, 3.4vw, 2.4rem); letter-spacing: -.03em; margin: .4rem 0 .6rem; }
+.offer p { margin: 0; max-width: 560px; }
+.offer-terms { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.offer-terms li { background: rgba(18,18,21,.1); border: 1px solid rgba(18,18,21,.18); border-radius: 999px; padding: .3rem .8rem; font-size: .85rem; font-weight: 600; }
+.offer-cta { display: grid; gap: .6rem; justify-items: center; }
+.offer-cta .btn { white-space: nowrap; }
+.offer-cta .btn svg { width: 18px; height: 18px; }
+.offer-link { color: var(--ink); font-size: .9rem; font-weight: 600; }
+@media (max-width: 900px) { .offer-cta { justify-items: start; } }
+.offer-fine { position: relative; margin-top: 1.6rem; font-size: .78rem; opacity: .75; }
+.tag-off { display: inline-block; vertical-align: middle; margin-left: .4rem; background: var(--gold); color: var(--ink); font-size: .7rem; font-weight: 700; letter-spacing: .04em; padding: .15rem .5rem; border-radius: 999px; }
+.offer .offer-fine { margin: 1.6rem auto 0; max-width: none; }
