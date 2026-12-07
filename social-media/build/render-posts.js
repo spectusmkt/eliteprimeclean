@@ -6,11 +6,11 @@ const fs = require('fs'), path = require('path');
   const only = process.argv[2];
   const files = fs.readdirSync(path.join(root, 'posts')).filter(f => f.endsWith('.html') && (!only || f.startsWith(only))).sort();
   const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
+  const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: Number(process.env.SCALE || 1) });
   for (const f of files) {
     await p.goto('file://' + path.join(root, 'posts', f), { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
-    const name = f.replace('.html', ''); const dir = path.join(root, 'out', 'posts', name);
+    const name = f.replace('.html', ''); const dir = path.join(root, 'out', process.env.SCALE > 1 ? 'posts-hd' : 'posts', name);
     fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
     const slides = await p.$$('section.slide');
     for (let i = 0; i < slides.length; i++) {

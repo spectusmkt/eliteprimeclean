@@ -408,8 +408,8 @@ write("11-christmas", [f"""
   {ring}
   <div style="position:absolute;left:0;right:0;top:330px;text-align:center">
     <p class="kicker" style="justify-content:center;color:var(--gold-l)">Season’s greetings</p>
-    <p class="signature" style="font-size:158px;line-height:1;margin-top:24px">Merry<br>Christmas</p>
-    <p style="font-size:34px;color:var(--soft);margin-top:26px;letter-spacing:.04em">Feliz Navidad · Feliz Natal</p>
+    <p class="signature" style="font-size:150px;line-height:1;margin-top:20px">Merry<br>Christmas</p>
+    <p style="font-size:25px;color:var(--soft);margin-top:12px;letter-spacing:.06em">Feliz Navidad · Feliz Natal</p>
   </div>
   <div style="position:absolute;left:90px;right:90px;top:930px;text-align:center">
     <p style="font-size:38px;line-height:1.45;color:#fff;font-weight:500">Thank you for letting us into your homes and businesses this year.<br>From our family to yours.</p>
