@@ -131,16 +131,16 @@ reel("r3-standard-vs-deep", 17, "Easy_Lemon.mp3", 0, [
     <p class="rl up" style="--d:1;margin-top:40px">Which one do you need?</p>
   </div>""", first=True),
     scene(3, 7.6, f"""
-  <div class="rpad" style="top:330px">
+  <div class="rpad" style="top:520px">
     <p class="rk up" style="--d:3.1">Standard cleaning</p>
     <p class="rh up" style="--d:3.3;font-size:100px;margin-top:24px">Keeps a clean home <em>clean.</em></p>
     <p class="rl up" style="--d:3.7;margin-top:24px">Weekly or every two weeks.</p>
     <div style="margin-top:30px">{item("Dusting, mirrors and glass", 4.1)}{item("Kitchen and bathrooms", 4.5)}{item("Vacuum and mop all floors", 4.9)}{item("Beds made, trash out", 5.3)}</div>
   </div>"""),
     scene(7.4, 12.6, f"""
-  <div class="photo" style="background-image:url({IMG}scrub-glove.jpg);top:auto;height:520px;opacity:.55"></div>
-  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,var(--ink),transparent)"></div>
-  <div class="rpad" style="top:300px">
+  <div class="photo" style="background-image:url({IMG}scrub-glove.jpg);top:auto;height:420px;opacity:.55"></div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(180deg,var(--ink),transparent)"></div>
+  <div class="rpad" style="top:420px">
     <p class="rk up" style="--d:7.5">Deep cleaning</p>
     <p class="rh up" style="--d:7.7;font-size:100px;margin-top:24px">Everything in Standard, <em>plus:</em></p>
     <div style="margin-top:30px">{item("Baseboards and trim, by hand", 8.3, True)}{item("Grout and soap scum", 8.7, True)}{item("Degreased stovetop", 9.1, True)}{item("Descaled fixtures", 9.5, True)}</div>

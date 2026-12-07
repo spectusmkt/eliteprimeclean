@@ -31,7 +31,7 @@ const FPS = 30;
     const fadeOut = Math.max(0, duration - 2);
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(dir, '%04d.jpg'),
       '-ss', String(music_start), '-i', path.join(root, 'music', music),
-      '-filter:a', `afade=t=in:st=0:d=0.4,afade=t=out:st=${fadeOut}:d=2,volume=0.85`,
+      '-filter:a', `afade=t=in:st=0:d=0.4,afade=t=out:st=${fadeOut}:d=2,loudnorm=I=-16:TP=-1.5:LRA=11`, '-ar', '48000',
       '-map', '0:v', '-map', '1:a', '-t', String(duration),
       '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-profile:v', 'high', '-movflags', '+faststart',
       '-c:a', 'aac', '-b:a', '192k', out]);
