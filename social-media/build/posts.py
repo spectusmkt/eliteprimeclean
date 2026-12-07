@@ -394,4 +394,58 @@ write("10-meet-geovana", [f"""
   {brand("dark")}
 </section>"""])
 
+
+# ---------------------------------------------------------------- 11 christmas (single, post Dec 25)
+import math, random
+random.seed(25)
+snow = "".join(spark(random.randint(20, 1040), random.randint(20, 1300), random.choice([14, 18, 22, 28, 36]), round(random.uniform(.25, .8), 2)) for _ in range(46))
+ring = "".join(spark(540 + 330 * math.cos(2 * math.pi * k / 28) - (22 if k % 2 else 14), 520 + 330 * math.sin(2 * math.pi * k / 28) - (22 if k % 2 else 14), 44 if k % 2 else 28) for k in range(28))
+write("11-christmas", [f"""
+<section class="slide dark">
+  <div class="cols"></div>
+  {snow}
+  <div style="position:absolute;left:190px;top:170px;width:700px;height:700px;border-radius:50%;border:2px solid rgba(201,165,100,.35);box-shadow:0 0 120px rgba(201,165,100,.18) inset"></div>
+  {ring}
+  <div style="position:absolute;left:0;right:0;top:330px;text-align:center">
+    <p class="kicker" style="justify-content:center;color:var(--gold-l)">Season’s greetings</p>
+    <p class="signature" style="font-size:158px;line-height:1;margin-top:24px">Merry<br>Christmas</p>
+    <p style="font-size:34px;color:var(--soft);margin-top:26px;letter-spacing:.04em">Feliz Navidad · Feliz Natal</p>
+  </div>
+  <div style="position:absolute;left:90px;right:90px;top:930px;text-align:center">
+    <p style="font-size:38px;line-height:1.45;color:#fff;font-weight:500">Thank you for letting us into your homes and businesses this year.<br>From our family to yours.</p>
+    <p style="font-size:30px;color:var(--gold-l);margin-top:26px;font-weight:500">Geovana &amp; the Elite Prime Clean team</p>
+  </div>
+  {brand("dark")}
+</section>"""])
+
+# ---------------------------------------------------------------- 12 new year (single, post Dec 31)
+random.seed(31)
+def _free():
+    while True:
+        x, y = random.randint(10, 1060), random.randint(10, 1320)
+        if (120 < y < 400 and 60 < x < 1020) or (860 < y < 1240 and 80 < x < 1000):
+            continue
+        return x, y
+_pts = [_free() for _ in range(70)]
+conf = "".join(
+    f'<span style="position:absolute;left:{_pts[i][0]}px;top:{_pts[i][1]}px;width:{w}px;height:{h}px;background:{random.choice(["#121215","#fff","#9a7a3f","#fff8e6"])};opacity:{random.uniform(.35,.85):.2f};transform:rotate({random.randint(0,180)}deg);border-radius:3px"></span>'
+    for i, (w, h) in enumerate([(random.choice([10, 14, 18]), random.choice([24, 30, 36])) for _ in range(70)]))
+sparks = "".join(spark(*_free()[:2], random.choice([22, 30, 44, 60]), round(random.uniform(.5, 1), 2)) for _ in range(14)).replace('class="sparkle"', 'class="sparkle" data-c="1"')
+write("12-new-year", [f"""
+<section class="slide gold">
+  {conf}
+  <div style="position:absolute;inset:0;color:#fff">{sparks}</div>
+  <div style="position:absolute;left:0;right:0;top:150px;text-align:center">
+    <p class="kicker" style="justify-content:center">Cheers to a fresh start</p>
+    <p class="signature" style="font-size:150px;line-height:1;margin-top:30px;color:var(--ink)">Happy New Year</p>
+  </div>
+  <div style="position:absolute;left:0;right:0;top:470px;text-align:center;font-size:400px;font-weight:800;letter-spacing:-.06em;line-height:.9;color:var(--ink)">20<span style="color:#fff">27</span></div>
+  <div style="position:absolute;left:110px;right:110px;top:900px;text-align:center">
+    <p style="font-size:48px;font-weight:700;letter-spacing:-.02em;line-height:1.25">New year. Fresh start.<br><span style="color:#fff">Clean slate.</span></p>
+    <p style="font-size:34px;line-height:1.45;margin-top:22px;font-weight:500">Thank you for an amazing 2026. We can’t wait to keep your spaces shining.</p>
+    <p style="font-size:28px;margin-top:20px;opacity:.8">Feliz Año Nuevo · Feliz Ano Novo</p>
+  </div>
+  {brand("gold")}
+</section>"""])
+
 print("posts written to", OUT)

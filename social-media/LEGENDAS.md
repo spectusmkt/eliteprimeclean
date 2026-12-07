@@ -212,6 +212,35 @@ Tudo em inglês para publicar (público americano). Abaixo de cada legenda vai a
 
 ---
 
+---
+
+## DATAS ESPECIAIS
+
+### 11 — Natal (post único · publicar 25/12)
+**Caption:**
+> Merry Christmas from all of us at Elite Prime Clean! 🎄✨
+> Thank you for letting us into your homes and businesses this year. It’s a privilege we never take for granted.
+> From our family to yours: Merry Christmas · Feliz Navidad · Feliz Natal.
+> — Geovana & the Elite Prime Clean team
+>
+> #MerryChristmas #FelizNavidad #FelizNatal #HappyHolidays #SmallBusiness #WomanOwnedBusiness #NJCleaning #ElitePrimeClean
+
+*PT:* Feliz Natal de todos nós da Elite Prime Clean! Obrigado por nos receberem nas suas casas e empresas este ano. É um privilégio que nunca tratamos como garantido. Da nossa família para a sua. Geovana e a equipe Elite Prime Clean.
+
+### 12 — Ano Novo (post único · publicar 31/12)
+**Caption:**
+> Happy New Year! 🥂✨
+> New year. Fresh start. Clean slate.
+> Thank you for an amazing 2026. We can’t wait to keep your spaces shining in 2027.
+> Feliz Año Nuevo · Feliz Ano Novo 🎉
+> 📞 (973) 391-6392 · eliteprimeclean.com
+>
+> #HappyNewYear #NewYear2027 #FreshStart #FelizAñoNuevo #FelizAnoNovo #SmallBusiness #NJCleaning #ElitePrimeClean
+
+*PT:* Feliz Ano Novo! Ano novo, recomeço, tudo limpo. Obrigado por um 2026 incrível. Mal podemos esperar para manter seus espaços brilhando em 2027.
+
+---
+
 ## Créditos das imagens
 - Fotos do site da Elite Prime Clean (antes e depois, ambientes).
 - Banco de imagens Unsplash (licença gratuita para uso comercial): luva amarela esfregando, escritório com profissional aspirando, saguão com balde e placa de piso molhado, pia de cozinha.
