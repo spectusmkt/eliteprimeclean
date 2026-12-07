@@ -1,0 +1,27 @@
+{
+  "r1-offer-deep-clean": {
+    "duration": 16,
+    "music": "Carefree.mp3",
+    "music_start": 0
+  },
+  "r2-before-after": {
+    "duration": 17,
+    "music": "Life_of_Riley.mp3",
+    "music_start": 0
+  },
+  "r3-standard-vs-deep": {
+    "duration": 17,
+    "music": "Easy_Lemon.mp3",
+    "music_start": 0
+  },
+  "r4-commercial": {
+    "duration": 17,
+    "music": "Wallpaper.mp3",
+    "music_start": 0
+  },
+  "r5-reviews": {
+    "duration": 17,
+    "music": "Inspired.mp3",
+    "music_start": 0
+  }
+}
